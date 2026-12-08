@@ -1,0 +1,18 @@
+{
+  "newBooking": {
+    "firstname": "Ravi",
+    "lastname": "Kumar",
+    "totalprice": 4500,
+    "depositpaid": true,
+    "bookingdates": { "checkin": "2027-01-10", "checkout": "2027-01-15" },
+    "additionalneeds": "Breakfast"
+  },
+  "updatedBooking": {
+    "firstname": "Ravi",
+    "lastname": "Kumar",
+    "totalprice": 6000,
+    "depositpaid": true,
+    "bookingdates": { "checkin": "2027-01-10", "checkout": "2027-01-18" },
+    "additionalneeds": "Breakfast and Dinner"
+  }
+}
