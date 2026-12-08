@@ -1,0 +1,9 @@
+{
+  "customer": { "firstName": "Ravi", "lastName": "Kumar", "postalCode": "560037" },
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt"],
+  "missingFields": [
+    { "case": "first name", "firstName": "", "lastName": "Kumar", "postalCode": "560037", "error": "First Name is required" },
+    { "case": "last name", "firstName": "Ravi", "lastName": "", "postalCode": "560037", "error": "Last Name is required" },
+    { "case": "postal code", "firstName": "Ravi", "lastName": "Kumar", "postalCode": "", "error": "Postal Code is required" }
+  ]
+}
