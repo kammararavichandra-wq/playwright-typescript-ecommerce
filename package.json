@@ -1,0 +1,23 @@
+{
+  "name": "playwright-typescript-ecommerce",
+  "version": "1.0.0",
+  "description": "UI and API test automation framework using Playwright with TypeScript (Page Object Model, fixtures, data-driven tests, CI)",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --project=chromium --project=firefox",
+    "test:api": "npx playwright test --project=api",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:headed": "npx playwright test --project=chromium --headed",
+    "report": "npx playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Ravichandra Kammara",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}
